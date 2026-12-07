@@ -1,0 +1,17 @@
+[project]
+name = "gpu-media-worker-homework1"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "certifi>=2024.2.2",
+    "pillow>=10,<15",
+    "pydantic>=2.7,<3",
+    "requests>=2.31,<3",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4.4,<5", "ipykernel>=6.29,<8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
