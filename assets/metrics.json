@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": null,
+  "ready_wait_s": null,
+  "load_s": null,
+  "latency_s": [
+    5.7738,
+    1.8622,
+    1.8684,
+    1.8604,
+    1.8589,
+    1.8448,
+    1.854,
+    1.8601,
+    1.8824,
+    1.8694
+  ],
+  "billable_s": null,
+  "billing_basis": "unavailable",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "prompt": "A whimsical editorial storybook illustration of a floating botanical greenhouse above Paris at golden hour, glass conservatory filled with lush plants, tiny bridges and warm lanterns, dreamy sky, rich detail, soft painterly light, no people, no text, no logos",
+    "seed_policy": "100 + asset index",
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "L40S"
+  },
+  "assets": [
+    {
+      "file": "asset-01.png",
+      "bytes": 520935,
+      "sha256": "f25cb2c0a367be7d382c580f746101d7acf8835db8521fe12e7a9d8cb0ef2e37"
+    },
+    {
+      "file": "asset-02.png",
+      "bytes": 508789,
+      "sha256": "d6498ba618ff45f69ff667b22cd9f8fa49cb52444959a8336819432b925d9873"
+    },
+    {
+      "file": "asset-03.png",
+      "bytes": 471154,
+      "sha256": "792f9e6e170a29280c0248c50ba952047a3c7311c061c02b61f5b01d2d179222"
+    },
+    {
+      "file": "asset-04.png",
+      "bytes": 530492,
+      "sha256": "b77462e6f84e0e321eb846079e8a29f1db4878b41e098f84a8145bcf30ed7c39"
+    },
+    {
+      "file": "asset-05.png",
+      "bytes": 477461,
+      "sha256": "7b588d32783446b60bf6ab5f62d40cf4da7e614b23e60c715086492eea6eb855"
+    },
+    {
+      "file": "asset-06.png",
+      "bytes": 466399,
+      "sha256": "c4f2142d3d940a48ab65d5c90e3cbbaaa5642e25a308c149c63ed8e667362ad2"
+    },
+    {
+      "file": "asset-07.png",
+      "bytes": 492091,
+      "sha256": "3f1cf3c626291c6ce2ef3768e2d7bfadea7e2e9f5b724808e44a0f0a4d234e68"
+    },
+    {
+      "file": "asset-08.png",
+      "bytes": 482764,
+      "sha256": "54b5a0b08210deb2fca49e01793e9de5258f7268431c517d0ff7309d22a4118f"
+    },
+    {
+      "file": "asset-09.png",
+      "bytes": 487062,
+      "sha256": "05caee3d632711ef6b674554e9e86189001395125c6dd53d9d8ab37638ba9894"
+    },
+    {
+      "file": "asset-10.png",
+      "bytes": 467201,
+      "sha256": "81713705a00114afc60fb86183ee59f6820507efd3fe9dc8e2330cd37f5830fc"
+    }
+  ],
+  "status": "completed"
+}
